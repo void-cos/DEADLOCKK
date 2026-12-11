@@ -1,0 +1,12 @@
+#IncludeRegexLine: ^[ 	]*[#%][ 	]*(include|import)[ 	]*[<"]([^">]+)([">])
+
+#IncludeRegexScan: ^.*$
+
+#IncludeRegexComplain: ^$
+
+#IncludeRegexTransform: 
+
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/external/SDL/src/core/windows/version.rc
+winresrc.h
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/external/SDL/src/core/windows/winresrc.h
+

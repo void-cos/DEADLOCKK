@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/cmake_install.cmake",
+		"C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/external/SDL/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

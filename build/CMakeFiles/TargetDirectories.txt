@@ -1,0 +1,13 @@
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/CMakeFiles/imgui.dir
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/CMakeFiles/deadlock_core.dir
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/CMakeFiles/deadlock.dir
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/CMakeFiles/deadlock_tests.dir
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/CMakeFiles/test.dir
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/CMakeFiles/edit_cache.dir
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/CMakeFiles/rebuild_cache.dir
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/external/SDL/CMakeFiles/SDL3-shared.dir
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/external/SDL/CMakeFiles/SDL3_test.dir
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/external/SDL/CMakeFiles/SDL_uclibc.dir
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/external/SDL/CMakeFiles/test.dir
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/external/SDL/CMakeFiles/edit_cache.dir
+C:/Users/Rodina Ibrahim/Desktop/DEADLOCK/build/external/SDL/CMakeFiles/rebuild_cache.dir

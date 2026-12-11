@@ -1,0 +1,82 @@
+CMakeFiles/imgui.dir/external/imgui/backends/imgui_impl_sdlrenderer3.cpp.obj: \
+ C:\Users\Rodina\ Ibrahim\Desktop\DEADLOCK\external\imgui\backends\imgui_impl_sdlrenderer3.cpp \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/imgui/imgui.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/imgui/imconfig.h \
+ C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/float.h \
+ C:/msys64/ucrt64/include/float.h C:/msys64/ucrt64/include/crtdefs.h \
+ C:/msys64/ucrt64/include/corecrt.h C:/msys64/ucrt64/include/_mingw.h \
+ C:/msys64/ucrt64/include/_mingw_mac.h \
+ C:/msys64/ucrt64/include/_mingw_secapi.h \
+ C:/msys64/ucrt64/include/vadefs.h \
+ C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdarg.h \
+ C:/msys64/ucrt64/include/stdarg.h \
+ C:/msys64/ucrt64/include/_mingw_stdarg.h \
+ C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stddef.h \
+ C:/msys64/ucrt64/include/stddef.h C:/msys64/ucrt64/include/string.h \
+ C:/msys64/ucrt64/include/sec_api/string_s.h \
+ C:/msys64/ucrt64/include/assert.h \
+ C:/msys64/ucrt64/include/c++/15.2.0/stdlib.h \
+ C:/msys64/ucrt64/include/c++/15.2.0/cstdlib \
+ C:/msys64/ucrt64/include/c++/15.2.0/x86_64-w64-mingw32/bits/c++config.h \
+ C:/msys64/ucrt64/include/c++/15.2.0/x86_64-w64-mingw32/bits/os_defines.h \
+ C:/msys64/ucrt64/include/c++/15.2.0/x86_64-w64-mingw32/bits/cpu_defines.h \
+ C:/msys64/ucrt64/include/c++/15.2.0/pstl/pstl_config.h \
+ C:/msys64/ucrt64/include/stdlib.h \
+ C:/msys64/ucrt64/include/corecrt_wstdlib.h \
+ C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/limits.h \
+ C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/syslimits.h \
+ C:/msys64/ucrt64/include/limits.h \
+ C:/msys64/ucrt64/include/sec_api/stdlib_s.h \
+ C:/msys64/ucrt64/include/malloc.h \
+ C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/mm_malloc.h \
+ C:/msys64/ucrt64/include/errno.h \
+ C:/msys64/ucrt64/include/c++/15.2.0/bits/std_abs.h \
+ C:\Users\Rodina\ Ibrahim\Desktop\DEADLOCK\external\imgui\backends\imgui_impl_sdlrenderer3.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_render.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_stdinc.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_platform_defines.h \
+ C:/msys64/ucrt64/include/wchar.h \
+ C:/msys64/ucrt64/include/corecrt_stdio_config.h \
+ C:/msys64/ucrt64/include/corecrt_wconio.h \
+ C:/msys64/ucrt64/include/sec_api/wconio_s.h \
+ C:/msys64/ucrt64/include/corecrt_wctype.h \
+ C:/msys64/ucrt64/include/_mingw_off_t.h \
+ C:/msys64/ucrt64/include/_mingw_stat64.h \
+ C:/msys64/ucrt64/include/swprintf.inl \
+ C:/msys64/ucrt64/include/sec_api/wchar_s.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_begin_code.h \
+ C:/msys64/ucrt64/lib/gcc/x86_64-w64-mingw32/15.2.0/include/stdint.h \
+ C:/msys64/ucrt64/include/stdint.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_close_code.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_blendmode.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_error.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_events.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_audio.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_endian.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_mutex.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_atomic.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_thread.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_properties.h \
+ C:/msys64/ucrt64/include/process.h \
+ C:/msys64/ucrt64/include/corecrt_startup.h \
+ C:/msys64/ucrt64/include/sys/types.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_iostream.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_camera.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_pixels.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_surface.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_rect.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_gamepad.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_guid.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_joystick.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_power.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_sensor.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_keyboard.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_keycode.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_scancode.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_video.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_mouse.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_notification.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_pen.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_touch.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_gpu.h \
+ C:/Users/RODINA~1/Desktop/DEADLOCK/external/SDL/include/SDL3/SDL_version.h
