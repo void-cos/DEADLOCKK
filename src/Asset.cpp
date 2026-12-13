@@ -16,7 +16,7 @@ const char* toString(AssetType t) noexcept {
     }
     return "Unknown";
 }
-//constructor
+//constructor & initialization
 Asset::Asset(string id, string name, AssetType type,
              double importance, int securityLevel)
     : id_(move(id)),
@@ -32,19 +32,19 @@ Asset::Asset(string id, string name, AssetType type,
     if (securityLevel_ < 0 || securityLevel_ > 10)
         throw invalid_argument("Asset security level must be in [0,10]");
 }
-
+// find vuln id
 void Asset::addVulnerability(Vulnerability v) {
     if (findVulnerability(v.getId()))
         throw invalid_argument(
             "Duplicate vulnerability id on asset '" + id_ + "': " + v.getId());
     vulns_.push_back(move(v));
 }
-
+//modification
 Vulnerability* Asset::findVulnerability(const string& id) noexcept {
     for (auto& v : vulns_) if (v.getId() == id) return &v;
     return nullptr;
 }
-
+//no modification
 const Vulnerability* Asset::findVulnerability(const string& id) const noexcept {
     for (const auto& v : vulns_) if (v.getId() == id) return &v;
     return nullptr;
@@ -56,7 +56,7 @@ double Asset::cumulativeRisk() const noexcept {
         if (!v.isPatched()) total += v.riskScore();
     return total;
 }
-
+//atleast one
 bool Asset::hasUnpatchedVulnerability() const noexcept {
     for (const auto& v : vulns_) if (!v.isPatched()) return true;
     return false;
