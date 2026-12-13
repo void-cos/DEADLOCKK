@@ -4,7 +4,7 @@
 using namespace std;
 
 namespace deadlock {
-
+//assets to text
 const char* toString(AssetType t) noexcept {
     switch (t) {
         case AssetType::Workstation:    return "Workstation";
@@ -16,7 +16,7 @@ const char* toString(AssetType t) noexcept {
     }
     return "Unknown";
 }
-
+//constructor
 Asset::Asset(string id, string name, AssetType type,
              double importance, int securityLevel)
     : id_(move(id)),
